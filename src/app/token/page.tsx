@@ -8,6 +8,7 @@ import DevSidebar from '@/components/DevSidebar';
 import Dock from '@/components/Dock';
 import TopMenuBar from '@/components/TopMenuBar';
 import ProofOfConceptBar from '@/components/ProofOfConceptBar';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 const TokenPage: React.FC = () => {
   const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
@@ -43,6 +44,7 @@ const TokenPage: React.FC = () => {
       <div className="token-page">
       <div className="token-container">
         {/* Hero Section */}
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
         <section className="token-hero">
           <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Paint <span style={{color: '#ffffff'}}>Token</span></h1>
           <p className="token-tagline">
@@ -92,11 +94,11 @@ const TokenPage: React.FC = () => {
                 and developers who contribute meaningful content and code that gets merged into production
               </li>
               <li>
-                <strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
-                dividends to token holders from subscription revenues and NFT marketplace fees
+                <del><strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
+                dividends to token holders from subscription revenues and NFT marketplace fees</del> <AmendmentMark n={1} />
               </li>
               <li>
-                <strong>Creation = Ownership:</strong> Create value, receive tokens, share in success
+                <del><strong>Creation = Ownership:</strong> Create value, receive tokens, share in success</del> <AmendmentMark n={1} />
               </li>
               <li>
                 <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via BSV
@@ -120,8 +122,8 @@ const TokenPage: React.FC = () => {
                 capital raising. $BPAINT tokens are rewards for contribution, not investment instruments
               </li>
               <li>
-                <strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
-                regulated equity shares separately from the token system
+                <del><strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
+                regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
               </li>
             </ul>
           </div>
@@ -188,7 +190,7 @@ const TokenPage: React.FC = () => {
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
-                  <span>Dividends to $BPAINT holders</span>
+                  <del><span>Dividends to $BPAINT holders</span></del> <AmendmentMark n={1} />
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
@@ -274,19 +276,19 @@ const TokenPage: React.FC = () => {
           <h2>Legal & Regulatory Notice</h2>
           <div className="legal-content">
             <p>
-              <strong>Revenue Sharing Model:</strong> The $BPAINT token is designed to enable revenue 
+              <del><strong>Revenue Sharing Model:</strong> The $BPAINT token is designed to enable revenue 
               sharing with contributors through dividend distributions. Token holders may receive dividends 
-              based on platform revenues from subscriptions and marketplace fees.
+              based on platform revenues from subscriptions and marketplace fees.</del> <AmendmentMark n={1} />
             </p>
             <p>
-              <strong>Trading & Liquidity:</strong> The $BPAINT token is intended to be freely tradable 
+              <del><strong>Trading & Liquidity:</strong> The $BPAINT token is intended to be freely tradable 
               on the Bitcoin Paint Exchange and associated platforms. We encourage an active secondary 
-              market to provide liquidity and price discovery for creators&apos; work.
+              market to provide liquidity and price discovery for creators&apos; work.</del> <AmendmentMark n={3} />
             </p>
             <p>
-              <strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
+              <del><strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
               tokens as a fundraising mechanism. These tokens will represent participation in the platform&apos;s 
-              success and may be offered through appropriate channels.
+              success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
             </p>
             <p>
               By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 
